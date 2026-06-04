@@ -1,0 +1,13 @@
+<meta>
+    <info author="Shafeer" type="script" version="1.0.0" description="Wesak Thorana with Server and Client scripts" />
+    
+    <!-- Client-side Script එක (type="client" එක අනිවාර්යයි) -->
+    <script src="client.lua" type="client" />
+    
+    <!-- Server-side Script එක (type="server" එක අනිවාර්යයි) -->
+    <script src="server.lua" type="server" />
+    
+    <!-- ඩවුන්ලෝඩ් වෙන්න ඕන 3D ෆයිල්ස් -->
+    <file src="thorana.txd" />
+    <file src="thorana.dff" />
+</meta>
